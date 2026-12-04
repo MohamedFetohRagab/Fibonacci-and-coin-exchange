@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fibonacci — Mohamed Fetoh</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <a class="brand" href="index.html">Mohamed <span>Fetoh</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="fibonacci.html" class="active">Fibonacci</a>
+      <a href="coin-exchange.html">Coin Exchange</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="card">
+      <h1>Fibonacci</h1>
+      <p>
+        The Fibonacci sequence starts with 0 and 1, and every number after that
+        is the sum of the two numbers before it:
+      </p>
+      <div class="formula">F(0) = 0 &nbsp;•&nbsp; F(1) = 1 &nbsp;•&nbsp; F(n) = F(n − 1) + F(n − 2)</div>
+      <p class="muted">So the sequence goes: 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55…</p>
+
+      <label for="fib-n">Enter n (0 – 1000)</label>
+      <input type="number" id="fib-n" min="0" max="1000" step="1" value="10" placeholder="e.g. 10">
+
+      <button id="fib-solve" type="button">Solve</button>
+
+      <div id="fib-result" class="result"></div>
+    </div>
+
+    <div class="card">
+      <h2>Try these</h2>
+      <p class="muted">F(10) = 55 &nbsp;•&nbsp; F(20) = 6,765 &nbsp;•&nbsp; F(50) = 12,586,269,025</p>
+    </div>
+  </main>
+
+  <footer>Built by Mohamed Fetoh — HTML, CSS &amp; JavaScript</footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

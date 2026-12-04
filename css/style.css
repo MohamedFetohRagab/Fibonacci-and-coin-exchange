@@ -1,0 +1,180 @@
+/* Mohamed Fetoh — Problem Solvers. Simple, no icons. */
+* { box-sizing: border-box; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f8;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+/* Floating navigation bar */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #111827;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 14px 24px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+.brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.brand span { color: #38bdf8; }
+
+.nav-links { display: flex; gap: 6px; flex-wrap: wrap; }
+
+.nav-links a {
+  color: #d1d5db;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background 0.2s, color 0.2s;
+}
+
+.nav-links a:hover { background: #1f2937; color: #fff; }
+.nav-links a.active { background: #2563eb; color: #fff; }
+
+.container { max-width: 820px; margin: 0 auto; padding: 28px 18px 60px; }
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 20px;
+  animation: fadeUp 0.4s ease both;
+}
+
+h1 { margin: 0 0 8px; font-size: 1.9rem; color: #111827; }
+h2 { margin-top: 0; color: #111827; }
+p { margin: 8px 0; }
+.muted { color: #6b7280; }
+
+.formula {
+  background: #eef2ff;
+  border-left: 4px solid #2563eb;
+  padding: 12px 16px;
+  border-radius: 8px;
+  font-size: 1.05rem;
+  margin: 14px 0;
+}
+
+label { display: block; font-weight: 600; margin: 16px 0 6px; }
+
+input[type="number"],
+input[type="text"] {
+  width: 100%;
+  padding: 12px 14px;
+  font-size: 1rem;
+  border: 2px solid #d1d5db;
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input[type="number"]:focus,
+input[type="text"]:focus { border-color: #2563eb; }
+
+button {
+  margin-top: 18px;
+  padding: 12px 28px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #fff;
+  background: #2563eb;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+button:hover { background: #1d4ed8; }
+button:active { transform: scale(0.98); }
+
+.result {
+  margin-top: 20px;
+  padding: 18px;
+  border-radius: 12px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  display: none;
+}
+
+.result.show { display: block; animation: fadeUp 0.3s ease both; }
+.result.error { background: #fef2f2; border-color: #fecaca; }
+
+.result .big {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #14532d;
+  word-break: break-all;
+}
+
+.result.error .big { color: #991b1b; }
+
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+
+.chip {
+  background: #dbeafe;
+  color: #1e40af;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.chip.coin { background: #fef3c7; color: #92400e; }
+
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+
+.problem-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 22px;
+  border: 1px solid #e5e7eb;
+  text-decoration: none;
+  color: inherit;
+  display: block;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+  animation: fadeUp 0.4s ease both;
+}
+
+.problem-card:hover {
+  transform: translateY(-3px);
+  border-color: #2563eb;
+}
+
+.problem-card h2 { color: #2563eb; margin-bottom: 6px; }
+
+footer {
+  text-align: center;
+  color: #9ca3af;
+  font-size: 0.9rem;
+  padding: 20px;
+}
+
+@media (max-width: 600px) {
+  .grid { grid-template-columns: 1fr; }
+  h1 { font-size: 1.5rem; }
+  .navbar { padding: 12px 16px; }
+}
